@@ -1,0 +1,8 @@
+[
+  { "id": "valorant",      "name": "Valorant",          "query": "Valorant OR VCT",                   "color": "#ff4655", "image": "images/games/valorant.jpg",      "pandascore": "valorant" },
+  { "id": "cs2",           "name": "Counter-Strike 2",  "query": "\"Counter-Strike\" OR CS2",         "color": "#f5a623", "image": "images/games/cs2.jpg",           "pandascore": "csgo" },
+  { "id": "lol",           "name": "League of Legends", "query": "League of Legends OR LoL esports",  "color": "#c89b3c", "image": "images/games/lol.jpg",           "pandascore": "lol" },
+  { "id": "dota2",         "name": "Dota 2",            "query": "Dota 2",                            "color": "#e0412e", "image": "images/games/dota2.jpg",         "pandascore": "dota2" },
+  { "id": "fortnite",      "name": "Fortnite",          "query": "Fortnite",                          "color": "#9d4dff", "image": "images/games/fortnite.jpg",      "pandascore": "" },
+  { "id": "rocket-league", "name": "Rocket League",     "query": "\"Rocket League\" OR RLCS",         "color": "#1e90ff", "image": "images/games/rocket-league.jpg", "pandascore": "rl" }
+]

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GGWire - Esports News</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Top bar -->
+  <header class="header">
+    <div class="container header-inner">
+
+      <!-- Logo -->
+      <a href="index.html" class="logo">GG<span>Wire</span></a>
+
+      <!-- Menu -->
+      <nav class="menu">
+        <a href="index.html" class="active">News</a>
+        <a href="games.html">Games</a>
+      </nav>
+
+      <!-- Search box -->
+      <input id="search" class="search" type="text" placeholder="Search news...">
+
+    </div>
+  </header>
+
+  <!-- Game buttons -->
+  <nav class="container tabs" id="game-tabs"></nav>
+
+  <main class="container">
+
+    <!-- Big news at the top -->
+    <section id="featured"></section>
+
+    <div class="layout">
+
+      <!-- Left side: news -->
+      <div>
+        <!-- Title above the news -->
+        <h2 class="section-title" id="section-title">Latest news</h2>
+
+        <!-- News cards -->
+        <section class="news-grid" id="news-grid">
+          <p class="message">Loading news...</p>
+        </section>
+      </div>
+
+      <!-- Right side: upcoming matches -->
+      <aside class="sidebar">
+        <h2 class="section-title">Upcoming matches</h2>
+        <div id="match-list"></div>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- Bottom bar -->
+  <footer class="footer">
+    <div class="container">
+      <p>News from <a href="https://gnews.io" target="_blank">GNews</a>, matches from <a href="https://pandascore.co" target="_blank">PandaScore</a>.</p>
+
+      <!-- Admin link -->
+      <a href="admin.html">Admin</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/helpers.js"></script>
+  <script src="js/cards.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

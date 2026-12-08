@@ -1,0 +1,40 @@
+# Gets new news and matches every 6 hours
+# Needs the secrets GNEWS_API_KEY and PANDASCORE_TOKEN (GitHub repo > Settings > Secrets and variables > Actions)
+
+name: Update news
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Get latest news
+        run: node scripts/fetch-news.js
+        env:
+          GNEWS_API_KEY: ${{ secrets.GNEWS_API_KEY }}
+
+      - name: Get upcoming matches
+        run: node scripts/fetch-matches.js
+        env:
+          PANDASCORE_TOKEN: ${{ secrets.PANDASCORE_TOKEN }}
+
+      - name: Save news and matches
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/news.json data/matches.json
+          git diff --staged --quiet || git commit -m "Update news and matches"
+          git push

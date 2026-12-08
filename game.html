@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GGWire - Game</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="game-page">
+
+  <!-- Top bar -->
+  <header class="header">
+    <div class="container header-inner">
+
+      <!-- Logo -->
+      <a href="index.html" class="logo">GG<span>Wire</span></a>
+
+      <!-- Menu -->
+      <nav class="menu">
+        <a href="index.html">News</a>
+        <a href="games.html" class="active">Games</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- Big banner with the game photo and name -->
+  <section class="game-banner">
+    <div class="container">
+      <a href="games.html" class="back">← All games</a>
+      <h1 id="game-name"></h1>
+      <p id="game-info"></p>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="layout">
+
+      <!-- Left side: news -->
+      <div>
+        <h2 class="section-title">Latest news</h2>
+        <section class="news-grid" id="news-grid">
+          <p class="message">Loading news...</p>
+        </section>
+      </div>
+
+      <!-- Right side: upcoming matches -->
+      <aside class="sidebar">
+        <h2 class="section-title">Upcoming matches</h2>
+        <div id="match-list"></div>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- Bottom bar -->
+  <footer class="footer">
+    <div class="container">
+      <p>News from <a href="https://gnews.io" target="_blank">GNews</a>, matches from <a href="https://pandascore.co" target="_blank">PandaScore</a>.</p>
+      <a href="admin.html">Admin</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/helpers.js"></script>
+  <script src="js/cards.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
