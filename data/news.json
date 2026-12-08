@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:56:27.215Z",
+  "updatedAt": "2026-12-08T23:23:24.546Z",
   "articles": [
     {
       "title": "Arcane studio Fortiche is making a 24-minute VALORANT short film for January 2027",
@@ -236,6 +236,15 @@
       "game": "dota2"
     },
     {
+      "title": "Epic Games Boss Shuts Down Talk of Halting AI Use After Fortnite Infinite Backlash",
+      "description": "Fan backlash following the launch of Fortnite Infinite was not enough to dissuade Epic Games from stopping its use of AI.",
+      "url": "https://www.polygon.com/fortnite-infinite-ai-backlash-epic-games-response/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fortnite-battle-pass.jpeg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-08T11:08:21Z",
+      "source": "Polygon",
+      "game": "fortnite"
+    },
+    {
       "title": "Fortnite Launches 'Infinite' Season Featuring Win Streak Challenge",
       "description": "Fortnite has introduced its new Battle Royale season, 'Infinite.' A new mechanic allows players to jump into the next match carrying the loadout from their victory, while the new Battle Pass includes eight Outfits.",
       "url": "https://www.invenglobal.com/articles/29685/fortnite-launches-infinite-season-featuring-win-streak-challenge",
@@ -314,15 +323,6 @@
       "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-465973693-e1796621438664.jpg?resize=1200,600",
       "publishedAt": "2026-12-07T09:58:11Z",
       "source": "Fortune",
-      "game": "fortnite"
-    },
-    {
-      "title": "Drake's virtual concert sets a new Fortnite record",
-      "description": "On Saturday, Drake broke the record for global attendance at a digital concert. He drew over 19 million players to Fortnite for the live event.",
-      "url": "https://www.latimes.com/entertainment-arts/music/story/2026-12-06/drakes-virtual-concert-sets-new-fortnite-record",
-      "image": "https://ca-times.brightspotcdn.com/dims4/default/5766e68/2147483647/strip/true/crop/4626x2429+0+298/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F18%2F7c%2F226b5c664f45968263526e4288c8%2Fmusic-drake-08915.jpg",
-      "publishedAt": "2026-12-07T01:24:14Z",
-      "source": "Los Angeles Times",
       "game": "fortnite"
     },
     {

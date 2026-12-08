@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:52:05.608Z",
+  "updatedAt": "2026-12-08T23:23:27.031Z",
   "matches": [
     {
       "game": "cs2",
@@ -31,7 +31,7 @@
           "image": "https://cdn-api.pandascore.co/images/team/image/136318/123px_marsborne_logo_allmode.png"
         }
       ],
-      "stream": ""
+      "stream": "https://www.twitch.tv/marsbornegaming"
     },
     {
       "game": "cs2",
@@ -47,7 +47,7 @@
           "image": "https://cdn-api.pandascore.co/images/team/image/132366/190px_lag_gaming_us_lightmode.png"
         }
       ],
-      "stream": ""
+      "stream": "https://www.twitch.tv/eslcs"
     },
     {
       "game": "valorant",
@@ -63,7 +63,7 @@
           "image": "https://cdn-api.pandascore.co/images/team/image/138708/473px_jade_lions_allmode.png"
         }
       ],
-      "stream": ""
+      "stream": "https://www.twitch.tv/valorant_pacific"
     },
     {
       "game": "valorant",
@@ -79,7 +79,7 @@
           "image": "https://cdn-api.pandascore.co/images/team/image/139571/godx_lightmode.png"
         }
       ],
-      "stream": ""
+      "stream": "https://www.twitch.tv/valorant_pacific"
     },
     {
       "game": "cs2",
@@ -143,7 +143,7 @@
           "image": "https://cdn-api.pandascore.co/images/team/image/129076/573px_sharper_esport_2021_allmode.png"
         }
       ],
-      "stream": ""
+      "stream": "https://www.twitch.tv/valorant_pacific"
     },
     {
       "game": "cs2",
