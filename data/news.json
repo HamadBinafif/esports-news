@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:23:24.546Z",
+  "updatedAt": "2026-12-09T10:16:38.758Z",
   "articles": [
     {
       "title": "Arcane studio Fortiche is making a 24-minute VALORANT short film for January 2027",
@@ -236,6 +236,42 @@
       "game": "dota2"
     },
     {
+      "title": "Disney Plus is getting video game-inspired content from creators.",
+      "description": "The videos, launching today in the US as part of the Games Creator Collection, are themed around Fortnite (which has featured many Disney and Marvel crossovers), Disney Dreamlight Valley, and Marvel Rivals.\nThe new video game content push from Disney Plus comes a couple days ahead of The Game Awards, which will stream on the service.\n[Link: Original Creator Content from Disney Games Now Streaming on Disney+ | https://press.disneyplus.com/news/original-creator-content-from-disney-games | Disney Plus Press]",
+      "url": "https://www.theverge.com/games/1052079/disney-plus-is-getting-video-game-inspired-content-from-creators",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
+      "publishedAt": "2026-12-08T17:48:43Z",
+      "source": "The Verge",
+      "game": "fortnite"
+    },
+    {
+      "title": "Disney+ Launches Dreamlight Valley, Fortnite and Marvel Rivals Content",
+      "description": "Disney+ has launched a new suite of content targeted at the \"Disney Dreamlight Valley,\" \"Marvel Rivals\" and Fortnite fan communities.",
+      "url": "https://variety.com/2026/tv/news/disney-plus-dreamlight-valley-fortnite-marvel-rivals-content-1236968639/",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Disney-Game-Creator-Content.jpg?w=1000&h=563&crop=1",
+      "publishedAt": "2026-12-08T17:00:00Z",
+      "source": "Variety",
+      "game": "fortnite"
+    },
+    {
+      "title": "When does Fortnite Infinite Season 1 end? Date and Battle Pass deadline",
+      "description": "Fortnite Infinite Season 1 only just started, and it is going to keep you occupied for the next few months.",
+      "url": "https://timesofindia.indiatimes.com/sports/esports/fortnite/when-does-fortnite-infinite-season-1-end-date-and-battle-pass-deadline/articleshow/136567606.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136567794,width-1280,height-720,imgsize-231774,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-08T16:22:00Z",
+      "source": "Times of India",
+      "game": "fortnite"
+    },
+    {
+      "title": "As Fortnite faces AI backlash, Epic exec says it's on the artists rather than \"the tool\" if you don't like it: \"Epic's art directors own the outcome\"",
+      "description": "Daniel Vogel claims AI lets artists \"spend more time on the creative decisions that matter\"",
+      "url": "https://www.gamesradar.com/games/fortnite/as-fortnite-faces-ai-backlash-epic-exec-says-its-on-the-artists-rather-than-the-tool-if-you-dont-like-it-epics-art-directors-own-the-outcome/",
+      "image": "https://cdn.mos.cms.futurecdn.net/TY3THFuQ44ZmvhsH7J7pK7-1920-80.jpg",
+      "publishedAt": "2026-12-08T12:45:50Z",
+      "source": "GamesRadar+",
+      "game": "fortnite"
+    },
+    {
       "title": "Epic Games Boss Shuts Down Talk of Halting AI Use After Fortnite Infinite Backlash",
       "description": "Fan backlash following the launch of Fortnite Infinite was not enough to dissuade Epic Games from stopping its use of AI.",
       "url": "https://www.polygon.com/fortnite-infinite-ai-backlash-epic-games-response/",
@@ -287,42 +323,6 @@
       "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Epic-Games-Responds-to-Fortnite-Infinite-AI-Backlash.jpg?w=1280",
       "publishedAt": "2026-12-07T12:23:34Z",
       "source": "VICE",
-      "game": "fortnite"
-    },
-    {
-      "title": "Tim Sweeney Says Epic Is \"All-In on AI\" and Is Not Reconsidering Its Use in Fortnite After the Battle Pass Backlash Against Infinite's Presumed AI Assets",
-      "description": "Epic founder and owner Tim Sweeney denied that Epic Games may reconsider AI usage in Fortnite following backlash against Infinite's assets.",
-      "url": "https://wccftech.com/tim-sweeney-epic-games-all-in-on-ai-fortnite-battle-pass-backlash/",
-      "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Fortnite-Infinite-Tim-Sweeney-1920x1080.jpg",
-      "publishedAt": "2026-12-07T12:00:00Z",
-      "source": "Wccftech",
-      "game": "fortnite"
-    },
-    {
-      "title": "Fortnite lead says AI use is being \"discussed internally\" following backlash to new season, but CEO Tim Sweeney isn't having it: \"Epic is all in on AI\"",
-      "description": "Players are concerned that a number of assets in Fortnite Infinite may have been AI-generated",
-      "url": "https://www.gamesradar.com/games/fortnite/fortnite-lead-says-ai-use-is-being-discussed-internally-following-backlash-to-new-season-but-ceo-tim-sweeney-isnt-having-it-epic-is-all-in-on-ai/",
-      "image": "https://cdn.mos.cms.futurecdn.net/xyxkPV3QDDgLFMKK6RBVtc-1920-80.jpg",
-      "publishedAt": "2026-12-07T11:56:33Z",
-      "source": "GamesRadar+",
-      "game": "fortnite"
-    },
-    {
-      "title": "Will Ninja return to regular streaming? Here's what the Fortnite star said about his future",
-      "description": "Popular Fortnite streamer Tyler “Ninja” Blevins has provided a status update on his future in livestreaming, saying he will no longer stream on a regular",
-      "url": "https://timesofindia.indiatimes.com/world/us-streamers/will-ninja-return-to-regular-streaming-heres-what-the-fortnite-star-said-about-his-future/articleshow/136523439.cms",
-      "image": "https://static.toiimg.com/thumb/msid-136523697,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "publishedAt": "2026-12-07T10:06:00Z",
-      "source": "Times of India",
-      "game": "fortnite"
-    },
-    {
-      "title": "The NSA looks to tighten its grip on AI companies and research",
-      "description": "In today's edition: Nvidia, Alice Huang, OpenAI, Michael Saylor, bitcoin, Drake does Fortnite.",
-      "url": "https://fortune.com/2026/12/07/nsa-looks-to-tighten-grip-ai-companies-research/",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-465973693-e1796621438664.jpg?resize=1200,600",
-      "publishedAt": "2026-12-07T09:58:11Z",
-      "source": "Fortune",
       "game": "fortnite"
     },
     {
