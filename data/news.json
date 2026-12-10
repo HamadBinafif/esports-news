@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-09T10:16:38.758Z",
+  "updatedAt": "2026-12-10T02:36:59.723Z",
   "articles": [
+    {
+      "title": "SOOP to Broadcast 3 Valorant Offseason Tournaments",
+      "description": "SOOP will broadcast three global Valorant offseason tournaments held in China, the United States, and South Korea from December 6 to 20.",
+      "url": "https://www.invenglobal.com/articles/29746/soop-to-broadcast-3-valorant-offseason-tournaments",
+      "image": "https://static.invenglobal.com/upload/image/2026/12/09/i1796793246763817.jpeg",
+      "publishedAt": "2026-12-09T05:12:13Z",
+      "source": "InvenGlobal",
+      "game": "valorant"
+    },
     {
       "title": "Arcane studio Fortiche is making a 24-minute VALORANT short film for January 2027",
       "description": "Riot Games has announced a 24-minute VALORANT short film made with Fortiche, the animation studio behind Arcane, which will arrive in January 2027.",
@@ -79,15 +88,6 @@
       "url": "https://www.invenglobal.com/articles/29602/g2-esports-reveals-new-valorant-roster-for-2027-vct-americas-season",
       "image": "https://static.invenglobal.com/upload/image/2026/12/04/i1796414129528655.png",
       "publishedAt": "2026-12-04T19:55:32Z",
-      "source": "InvenGlobal",
-      "game": "valorant"
-    },
-    {
-      "title": "VALORANT Masters Seoul to Be Held at KINTEX on Feb. 20 Next Year",
-      "description": "Riot Games announced that 2027 Masters Seoul, an international VALORANT esports tournament, will be held from February 20 to March 7, 2027, at KINTEX in Goyang. A total of 12 teams from four regions will participate in the tournament.",
-      "url": "https://www.invenglobal.com/articles/29354/valorant-masters-seoul-to-be-held-at-kintex-on-feb-20-next-year",
-      "image": "https://static.invenglobal.com/upload/image/2026/12/02/i1796174948555751.jpeg",
-      "publishedAt": "2026-12-02T01:27:59Z",
       "source": "InvenGlobal",
       "game": "valorant"
     },
@@ -236,6 +236,24 @@
       "game": "dota2"
     },
     {
+      "title": "Disney+ Adds Creator Videos Inspired by Fortnite, Disney Dreamlight Valley, and Marvel Rivals",
+      "description": "Disney+ is expanding its gaming-related offerings with a new collection of original creator-driven videos inspired by three popular video games: Fortnite, Disney Dreamlight Valley, and Marvel Rivals.",
+      "url": "https://wdwnt.com/2026/12/disney-adds-creator-videos-inspired-by-fortnite-disney-dreamlight-valley-and-marvel-rivals/",
+      "image": "https://r2-media.wdwnt.com/2026/12/IMG_2655.jpeg",
+      "publishedAt": "2026-12-09T02:30:00Z",
+      "source": "wdwnt.com",
+      "game": "fortnite"
+    },
+    {
+      "title": "Free Doctor Doom ‘Fortnite’ Cosmetics Now Available via Disney+ Perks",
+      "description": "Disney+ subscribers in the United States can now claim two free Doctor Doom-themed cosmetics in Fortnite through the Disney+ Perks program ahead of Avengers: Doomsday.",
+      "url": "https://wdwnt.com/2026/12/free-doctor-doom-fortnite-cosmetics-now-available-via-disney-perks/",
+      "image": "https://r2-media.wdwnt.com/2026/12/IMG_2658-1024x768.png",
+      "publishedAt": "2026-12-09T01:30:00Z",
+      "source": "wdwnt.com",
+      "game": "fortnite"
+    },
+    {
       "title": "Disney Plus is getting video game-inspired content from creators.",
       "description": "The videos, launching today in the US as part of the Games Creator Collection, are themed around Fortnite (which has featured many Disney and Marvel crossovers), Disney Dreamlight Valley, and Marvel Rivals.\nThe new video game content push from Disney Plus comes a couple days ahead of The Game Awards, which will stream on the service.\n[Link: Original Creator Content from Disney Games Now Streaming on Disney+ | https://press.disneyplus.com/news/original-creator-content-from-disney-games | Disney Plus Press]",
       "url": "https://www.theverge.com/games/1052079/disney-plus-is-getting-video-game-inspired-content-from-creators",
@@ -304,24 +322,6 @@
       "url": "https://www.vice.com/en/article/drake-makes-gaming-history-as-more-than-19-million-players-attend-virtual-concert/",
       "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Web_Photo_Editor-2026-12-07T120014.083.jpg?w=1200",
       "publishedAt": "2026-12-07T18:09:28Z",
-      "source": "VICE",
-      "game": "fortnite"
-    },
-    {
-      "title": "Tim Sweeney says Epic is 'all in on AI' after Fortnite Infinite backlash",
-      "description": "Epic Games CEO Tim Sweeney has said the company is \"all in on AI\", rejecting claims that it is rethinking its use of the technology after players accused Fortnite Infinite of using AI-generated art.",
-      "url": "https://www.invenglobal.com/articles/29672/tim-sweeney-says-epic-is-all-in-on-ai-after-fortnite-infinite-backlash",
-      "image": "https://static.invenglobal.com/upload/image/2026/12/07/r1796665906201325.jpeg",
-      "publishedAt": "2026-12-07T17:54:20Z",
-      "source": "InvenGlobal",
-      "game": "fortnite"
-    },
-    {
-      "title": "Epic Games Responds to Fortnite Infinite AI Backlash",
-      "description": "Epic Games responds to the Fortnite Infinite AI backlash after players questioned how the new Battle Pass skins and map art were made.",
-      "url": "https://www.vice.com/en/article/epic-games-responds-fortnite-infinite-ai-backlash/",
-      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Epic-Games-Responds-to-Fortnite-Infinite-AI-Backlash.jpg?w=1280",
-      "publishedAt": "2026-12-07T12:23:34Z",
       "source": "VICE",
       "game": "fortnite"
     },
