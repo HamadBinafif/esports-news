@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:09:10.957Z",
+  "updatedAt": "2026-12-11T14:07:38.952Z",
   "articles": [
     {
       "title": "SOOP to Broadcast 3 Valorant Offseason Tournaments",
@@ -92,6 +92,15 @@
       "game": "valorant"
     },
     {
+      "title": "How I Trade in CS2: Beyond Steam’s Limitations",
+      "description": "Steam was the first place most Counter-Strike fans bought and sold cosmetics, and I am no exception. Everything was linked to my gaming account, and I knew how it all worked. As my collection grew, I wanted a better way to trade CS2 skins—one that didn’t rely on a single marketplace for every transaction. I use several",
+      "url": "https://techstartups.com/2026/12/10/how-i-trade-in-cs2-beyond-steams-limitations/",
+      "image": "https://techstartups.com/wp-content/uploads/2026/12/How-I-Trade-in-CS2-Beyond-Steams-Limitations.jpg",
+      "publishedAt": "2026-12-10T14:42:14Z",
+      "source": "TechStartups.com",
+      "game": "cs2"
+    },
+    {
       "title": "Nexon Releases New Transcendence Class Sierra in Counter-Strike Online",
       "description": "Nexon added a new Transcendence Class, 'Sierra', to its FPS game Counter-Strike Online on December 10. This update also includes optimization that boosts the average frame rate of 'Studio Mode' by up to 7 times compared to before.",
       "url": "https://www.invenglobal.com/articles/29818/nexon-releases-new-transcendence-class-sierra-in-counter-strike-online",
@@ -173,15 +182,6 @@
       "game": "cs2"
     },
     {
-      "title": "Malaysian team of seniors wins Counter-Strike 2 e-sports contest in Singapore",
-      "description": "The contest was Asia’s first offline international senior e-sports tournament. Read more at straitstimes.com.",
-      "url": "https://www.straitstimes.com/singapore/malaysian-team-of-seniors-wins-counter-strike-2-e-sports-contest-in-singapore",
-      "image": "https://cassette.sphdigital.com.sg/image/straitstimes/892ee509fc992397381465aac9b812589781491378539a68819a4e94137f44f6?t=og",
-      "publishedAt": "2026-11-14T13:55:55Z",
-      "source": "The Straits Times",
-      "game": "cs2"
-    },
-    {
       "title": "LoL Champion Eunpyeong Meditech High School: \"Hope More Students Participate\"",
       "description": "On the 6th, Eunpyeong Meditech High School defeated Ahyeon Information Industry High School to win the League of Legends tournament finals at the 2026 National Middle & High School Esports Championship held at Busan Esports Arena.",
       "url": "https://www.invenglobal.com/articles/29627/lol-champion-eunpyeong-meditech-high-school-hope-more-students-participate",
@@ -234,6 +234,33 @@
       "publishedAt": "2026-11-11T22:12:41Z",
       "source": "InvenGlobal",
       "game": "dota2"
+    },
+    {
+      "title": "Fortnite Releases 2 Post Malone Collaboration Outfits",
+      "description": "Epic Games announced on December 11 that it has introduced Post Malone collaboration content to Fortnite. Marking Post Malone's arrival in the Icon Series, two outfits, three emotes, and three Jam Tracks based on his hit songs have been added.",
+      "url": "https://www.invenglobal.com/articles/29834/fortnite-releases-2-post-malone-collaboration-outfits",
+      "image": "https://static.invenglobal.com/upload/image/2026/12/11/i1796948954439948.jpeg",
+      "publishedAt": "2026-12-11T00:27:17Z",
+      "source": "InvenGlobal",
+      "game": "fortnite"
+    },
+    {
+      "title": "Fortnite x Kung Fu Panda collaboration: Release date, skins, price, and more",
+      "description": "The Dragon Warrior is heading to Fortnite Infinite Season 1.",
+      "url": "https://timesofindia.indiatimes.com/sports/esports/fortnite/fortnite-x-kung-fu-panda-collaboration-release-date-skins-price-and-more/articleshow/136632571.cms",
+      "image": "https://static.toiimg.com/thumb/msid-136632623,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+      "publishedAt": "2026-12-10T17:17:00Z",
+      "source": "Times of India",
+      "game": "fortnite"
+    },
+    {
+      "title": "Indie studio says Epic asked to use AI in Fortnite crossover - a collab the devs admit is \"keeping our studio open,\" even if that means \"selling out\"",
+      "description": "\"No AI was used in the development of our assets\" as Kaizen Game Works \"said no\" to the tech",
+      "url": "https://www.gamesradar.com/games/fortnite/indie-studio-says-epic-asked-to-use-ai-in-fortnite-crossover-a-collab-the-devs-admit-is-keeping-our-studio-open-even-if-that-means-selling-out/",
+      "image": "https://cdn.mos.cms.futurecdn.net/HWANekizLcxpW2hRfw6AHY-1920-80.jpg",
+      "publishedAt": "2026-12-10T16:19:25Z",
+      "source": "GamesRadar+",
+      "game": "fortnite"
     },
     {
       "title": "Epic Games is going all in on AI, whether ‘Fortnite' players like it or not",
@@ -296,33 +323,6 @@
       "image": "https://cdn.mos.cms.futurecdn.net/Trk7rUjnWBDjTicBQdXJuJ-1349-80.jpg",
       "publishedAt": "2026-12-09T18:27:00Z",
       "source": "Windows Central",
-      "game": "fortnite"
-    },
-    {
-      "title": "Fortnite AI backlash is \"silly,\" Epic Games co-founder says – not a \"single asset\" looks like slop, and he'd know because he's \"played Fortnite longer than you\" and owns 2,807 skins",
-      "description": "Mark Rein says \"all this negative talk about AI is so silly\"",
-      "url": "https://www.gamesradar.com/games/fortnite/fortnite-ai-backlash-is-silly-epic-games-co-founder-says-not-a-single-asset-looks-like-slop-and-hed-know-because-hes-played-fortnite-longer-than-you-and-owns-2-807-skins/",
-      "image": "https://cdn.mos.cms.futurecdn.net/z9comQUKWDYHt5rYWYvdCe-1920-80.jpg",
-      "publishedAt": "2026-12-09T17:47:50Z",
-      "source": "GamesRadar+",
-      "game": "fortnite"
-    },
-    {
-      "title": "Fortnite Post Malone Skin Revealed - Release Date, Cosmetics and Price",
-      "description": "The Fortnite Post Malone skin arrives on December 10. Here are the release times, all cosmetics, estimated V-Bucks prices,",
-      "url": "https://www.vice.com/en/article/fortnite-post-malone-skin-release-date-cosmetics-price/",
-      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/Fortnite-Post-Malone-Skin-Revealed-Release-Date-Cosmetics-and-Price.jpg?w=1280",
-      "publishedAt": "2026-12-09T16:56:58Z",
-      "source": "VICE",
-      "game": "fortnite"
-    },
-    {
-      "title": "Fortnite x Post Malone collaboration: Release date, skins, price, and more",
-      "description": "Post Malone is joining Fortnite as the second Icon Series star of Infinite Season 1.",
-      "url": "https://timesofindia.indiatimes.com/sports/esports/fortnite/fortnite-x-post-malone-collaboration-release-date-skins-price-and-more/articleshow/136599406.cms",
-      "image": "https://static.toiimg.com/thumb/msid-136599578,width-1280,height-720,imgsize-2576779,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "publishedAt": "2026-12-09T16:29:00Z",
-      "source": "Times of India",
       "game": "fortnite"
     },
     {
