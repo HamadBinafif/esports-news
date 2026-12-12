@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-11T14:07:38.952Z",
+  "updatedAt": "2026-12-12T09:15:37.602Z",
   "articles": [
+    {
+      "title": "Riot Games Unveils Trailer for VALORANT Animated Short Film",
+      "description": "Riot Games revealed the trailer for its VALORANT animated short film OPERATION NIGHTFALL at The Game Awards (TGA) 2026 on December 11 (KST). The 24-minute short film is scheduled to be released in January 2027.",
+      "url": "https://www.invenglobal.com/articles/29893/riot-games-unveils-trailer-for-valorant-animated-short-film",
+      "image": "https://static.invenglobal.com/upload/image/2026/12/11/r1796962565434513.jpeg",
+      "publishedAt": "2026-12-11T04:14:06Z",
+      "source": "InvenGlobal",
+      "game": "valorant"
+    },
+    {
+      "title": "Riot Games Unveils Trailer for VALORANT Animated Short",
+      "description": "On December 11 KST, Riot Games unveiled the trailer for the VALORANT animated short OPERATION NIGHTFALL at The Game Awards (TGA) 2026. The 24-minute film is scheduled for release in January 2027.",
+      "url": "https://www.invenglobal.com/articles/29893/riot-games-unveils-trailer-for-valorant-animated-short",
+      "image": "https://static.invenglobal.com/upload/image/2026/12/11/i1796962565434513.jpeg",
+      "publishedAt": "2026-12-11T04:14:06Z",
+      "source": "InvenGlobal",
+      "game": "valorant"
+    },
     {
       "title": "SOOP to Broadcast 3 Valorant Offseason Tournaments",
       "description": "SOOP will broadcast three global Valorant offseason tournaments held in China, the United States, and South Korea from December 6 to 20.",
@@ -74,22 +92,13 @@
       "game": "valorant"
     },
     {
-      "title": "Reigning VALORANT world champions LOUD unveil rebuilt 2027 roster",
-      "description": "LOUD has revealed its 2027 VALORANT roster, branding the new line-up 'LOUD 2.0' with tkzin, DaviH, cortezia, artzin and basic.",
-      "url": "https://www.invenglobal.com/articles/29610/reigning-valorant-world-champions-loud-unveil-rebuilt-2027-roster",
-      "image": "https://static.invenglobal.com/upload/image/2026/12/05/r1796432421889044.jpeg",
-      "publishedAt": "2026-12-05T01:04:18Z",
-      "source": "InvenGlobal",
-      "game": "valorant"
-    },
-    {
-      "title": "G2 Esports reveals new VALORANT roster for 2027 VCT Americas season",
-      "description": "G2 Esports has announced its new VALORANT roster for the 2027 VCT Americas season, led by South Korean player Song “HYUNMIN” Hyun-min, with the team set to make its competitive debut at Red Bull Home",
-      "url": "https://www.invenglobal.com/articles/29602/g2-esports-reveals-new-valorant-roster-for-2027-vct-americas-season",
-      "image": "https://static.invenglobal.com/upload/image/2026/12/04/i1796414129528655.png",
-      "publishedAt": "2026-12-04T19:55:32Z",
-      "source": "InvenGlobal",
-      "game": "valorant"
+      "title": "Shunning engines, working on puzzles and staying off Counter-Strike: How Sindarov became chess' newest king",
+      "description": "Till the end of 2024, Javokhir, while already being a very strong GM, wasn't as hardworking as some of the other players at the elite level. As soon as 2025 daw",
+      "url": "https://www.newindianexpress.com/sport/sports-news/2026/Dec/11/shunning-engines-working-on-puzzles-and-staying-off-counter-strike-how-sindarov-became-chess-newest-king",
+      "image": "https://cf-images.assettype.com/newindianexpress%2F2026-12-11%2Fwh541hzg%2FSindarov-MichalWalusza.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+      "publishedAt": "2026-12-11T18:04:37Z",
+      "source": "The New Indian Express",
+      "game": "cs2"
     },
     {
       "title": "How I Trade in CS2: Beyond Steam’s Limitations",
@@ -173,15 +182,6 @@
       "game": "cs2"
     },
     {
-      "title": "FURIA crowned back-to-back BLAST Premier Rivals Hong Kong champions as 30,000 fans celebrate world-class Counter-Strike",
-      "description": "FURIA defeat Team Spirit 3-0 to claim another BLAST Premier trophy, as Hong Kong celebrates a spectacular weekend of esports and confirms the tournament's return in 2027.",
-      "url": "https://www.manilatimes.net/2026/11/15/tmt-newswire/pr-newswire/furia-crowned-back-to-back-blast-premier-rivals-hong-kong-champions-as-30000-fans-celebrate-world-class-counter-strike/2470347",
-      "image": "https://manilatimes.net/manilatimes/uploads/images/2026/11/15/1308830.jpg",
-      "publishedAt": "2026-11-15T15:44:53Z",
-      "source": "The Manila Times",
-      "game": "cs2"
-    },
-    {
       "title": "LoL Champion Eunpyeong Meditech High School: \"Hope More Students Participate\"",
       "description": "On the 6th, Eunpyeong Meditech High School defeated Ahyeon Information Industry High School to win the League of Legends tournament finals at the 2026 National Middle & High School Esports Championship held at Busan Esports Arena.",
       "url": "https://www.invenglobal.com/articles/29627/lol-champion-eunpyeong-meditech-high-school-hope-more-students-participate",
@@ -227,13 +227,40 @@
       "game": "lol"
     },
     {
-      "title": "Dota 2 confirmed for Esports World Cup 2027, its fourth straight year in the lineup",
-      "description": "The Esports Foundation has confirmed that Dota 2 will be part of Esports World Cup (EWC) 2027, the fourth year in a row the Valve game has been in the lineup. Dota 2 is a multiplayer online battle are",
-      "url": "https://www.invenglobal.com/articles/28469/dota-2-confirmed-for-esports-world-cup-2027-its-fourth-straight-year-in-the-lineup",
-      "image": "https://static.invenglobal.com/upload/image/2026/11/11/i1794435158113550.png",
-      "publishedAt": "2026-11-11T22:12:41Z",
+      "title": "Drake's \"Take Care\" Back On Top Of The Charts Following \"Fortnite\" Event",
+      "description": "Drake remains one of the biggest artists in the entire world, and his classic albums continue to reach new audiences.",
+      "url": "https://www.hotnewhiphop.com/1018184-drake-take-care-fortnite-event-charts",
+      "image": "https://www.hotnewhiphop.com/imgprst/2292x1200-fit-81-auto/2026/12/2022-10-18T093628Z_1767151808_MT1USATODAY19253188_RTRMADP_3_NBA-PRESEASON-CHICAGO-BULLS-AT-TORONTO-RAPTORS-12.jpg",
+      "publishedAt": "2026-12-11T19:58:15Z",
+      "source": "HotNewHipHop",
+      "game": "fortnite"
+    },
+    {
+      "title": "Square Enix debuts new Final Fantasy VII Revelation trailer at The Game Awards",
+      "description": "The Battle for the Planet trailer shows Cloud and his friends' final stand against Sephiroth ahead of the April 8th 2027 launch. Square Enix also announced Final Fantasy VII Remake series collaborations with Fortnite and Honkai: Star Rail, and set January 26th 2027 as Tifa Lockhart's start date in Street Fighter 6.",
+      "url": "https://www.invenglobal.com/articles/29899/square-enix-debuts-new-final-fantasy-vii-revelation-trailer-at-the-game-awards",
+      "image": "https://static.invenglobal.com/upload/image/2026/12/11/r1796964277219956.jpeg",
+      "publishedAt": "2026-12-11T04:46:22Z",
       "source": "InvenGlobal",
-      "game": "dota2"
+      "game": "fortnite"
+    },
+    {
+      "title": "Fortnite Reveals Final Fantasy 7 Remake Collab at The Game Awards",
+      "description": "The Game Awards unveils Final Fantasy 7 Remake collaboration with Fortnite, and it includes a Sephiroth skin.",
+      "url": "https://www.polygon.com/fortnite-final-fantasy-7-remake-series-collab-sephiroth-skin-reveal/",
+      "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-10-at-9-04-30-pm.jpg?w=1600&h=900&fit=crop",
+      "publishedAt": "2026-12-11T02:10:42Z",
+      "source": "Polygon",
+      "game": "fortnite"
+    },
+    {
+      "title": "Final Fantasy 7 Fortnite Collab Announced at The Game Awards",
+      "description": "The Final Fantasy 7 Fortnite collab arrives in January 2027. Here’s what the Game Awards teaser hints at for Sephiroth, Cloud, and the Buster Sword.",
+      "url": "https://www.vice.com/en/article/final-fantasy-7-fortnite-collab/",
+      "image": "https://www.vice.com/wp-content/uploads/sites/2/2026/12/final-fantasy-7-fortnite-collab.jpg?w=1280",
+      "publishedAt": "2026-12-11T02:10:03Z",
+      "source": "VICE",
+      "game": "fortnite"
     },
     {
       "title": "Fortnite Releases 2 Post Malone Collaboration Outfits",
@@ -287,42 +314,6 @@
       "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261208-fortnite-sweeney-sjr-1600-adc72d.jpg",
       "publishedAt": "2026-12-09T22:38:39Z",
       "source": "NBC News",
-      "game": "fortnite"
-    },
-    {
-      "title": "Post Malone Joins Fortnite Icon Series",
-      "description": "Post Malone joins Fortnite Icon Series while celebrating the 10th anniversary of his debut album 'Stoney.'",
-      "url": "https://www.billboard.com/music/music-news/post-malone-fortnite-icon-series-1236400557/",
-      "image": "https://www.billboard.com/wp-content/uploads/2026/12/Post-Malone-Icon-Series-.jpg?w=1024",
-      "publishedAt": "2026-12-09T22:00:23Z",
-      "source": "Billboard",
-      "game": "fortnite"
-    },
-    {
-      "title": "‘I get pissed when I lose’: Coco Gauff reveals her unexpected reaction to Fortnite defeats after tennis losses",
-      "description": "Coco Gauff had plenty to be proud of in 2026, even though she did not add another Grand Slam title to her collection.",
-      "url": "https://timesofindia.indiatimes.com/sports/international-sports/i-get-pissed-when-i-lose-coco-gauff-reveals-her-unexpected-reaction-to-fortnite-defeats-after-tennis-losses/articleshow/136604627.cms",
-      "image": "https://static.toiimg.com/thumb/msid-136604655,width-1280,height-720,imgsize-48798,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-      "publishedAt": "2026-12-09T21:45:00Z",
-      "source": "Times of India",
-      "game": "fortnite"
-    },
-    {
-      "title": "What is PlayStation Wrap-Up 2026? How to see your most played games",
-      "description": "Whether it’s GTA, Fortnite or Call of Duty, the video game giant reveals how much time gamers have spent playing, their most-loved titles and their biggest achievements over the past year",
-      "url": "https://www.standard.co.uk/culture/gaming/what-is-playstation-wrapup-2026-most-played-games-b1308411.html",
-      "image": "https://static.standard.co.uk/2026/12/09/17/2305935210..?trim=200,0,200,0&auto=webp&quality=75&width=1200",
-      "publishedAt": "2026-12-09T18:51:51Z",
-      "source": "Evening Standard",
-      "game": "fortnite"
-    },
-    {
-      "title": "Fortnite is facing major backlash over suspected AI art — and Epic Games isn't backing down \"Do you think artists dream at night about creating signs like these?\"",
-      "description": "Following the record-breaking launch of Fortnite Infinite, players have accused Epic of slipping generative AI into new skins and map props",
-      "url": "https://www.windowscentral.com/gaming/fortnite-is-facing-major-backlash-over-suspected-ai-art-and-epic-games-isnt-backing-down-do-you-think-artists-dream-at-night-about-creating-signs-like-these",
-      "image": "https://cdn.mos.cms.futurecdn.net/Trk7rUjnWBDjTicBQdXJuJ-1349-80.jpg",
-      "publishedAt": "2026-12-09T18:27:00Z",
-      "source": "Windows Central",
       "game": "fortnite"
     },
     {
